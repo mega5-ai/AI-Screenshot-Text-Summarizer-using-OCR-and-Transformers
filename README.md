@@ -1,0 +1,2 @@
+# AI-Screenshot-Text-Summarizer-using-OCR-and-Transformers
+AI Screenshot Text Summarizer is an intelligent web-based application that automatically extracts and summarizes text from screenshots or images containing written content. The goal of this project is to help users quickly understand important information from screenshots such as lecture notes, articles, or documents without reading the entire text
